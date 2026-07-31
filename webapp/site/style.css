@@ -1,0 +1,255 @@
+:root {
+  --bg: #f7f9fc;
+  --surface: #ffffff;
+  --ink: #2c3e6b;
+  --ink-soft: #616e90;
+  --border: #e1e8f5;
+  --primary: #5589e9;
+  --primary-dark: #2c3e6b;
+  --primary-darker: #212f50;
+  --primary-soft: #e1e8f5;
+  --primary-soft-2: #c5d5f3;
+  --accent-green: #d4e7d7;
+  --chip-bg: #e1e8f5;
+  --chip-active-bg: #5589e9;
+  --chip-active-ink: #ffffff;
+  --radius: 14px;
+  --shadow: 0 1px 3px rgba(44, 62, 107, 0.08), 0 8px 24px rgba(44, 62, 107, 0.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1730;
+    --surface: #16213f;
+    --ink: #f7f9fc;
+    --ink-soft: #a6afc9;
+    --border: #26314f;
+    --primary: #5589e9;
+    --primary-dark: #5589e9;
+    --primary-darker: #99b8f2;
+    --primary-soft: #1c2a4d;
+    --primary-soft-2: #24365e;
+    --accent-green: #22352b;
+    --chip-bg: #1c2a4d;
+    --chip-active-bg: #5589e9;
+    --chip-active-ink: #ffffff;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1730; --surface: #16213f; --ink: #f7f9fc; --ink-soft: #a6afc9; --border: #26314f;
+  --primary: #5589e9; --primary-dark: #5589e9; --primary-darker: #99b8f2;
+  --primary-soft: #1c2a4d; --primary-soft-2: #24365e; --accent-green: #22352b;
+  --chip-bg: #1c2a4d; --chip-active-bg: #5589e9; --chip-active-ink: #ffffff;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+:root[data-theme="light"] {
+  --bg: #f7f9fc; --surface: #ffffff; --ink: #2c3e6b; --ink-soft: #616e90; --border: #e1e8f5;
+  --primary: #5589e9; --primary-dark: #2c3e6b; --primary-darker: #212f50;
+  --primary-soft: #e1e8f5; --primary-soft-2: #c5d5f3; --accent-green: #d4e7d7;
+  --chip-bg: #e1e8f5; --chip-active-bg: #5589e9; --chip-active-ink: #ffffff;
+  --shadow: 0 1px 3px rgba(44, 62, 107, 0.08), 0 8px 24px rgba(44, 62, 107, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.site-header {
+  padding: 2.5rem 1.5rem 1.5rem;
+  text-align: center;
+}
+.site-header h1 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.site-header h1 span {
+  color: var(--primary);
+}
+.subtitle {
+  margin: 0 auto;
+  max-width: 40rem;
+  color: var(--ink-soft);
+  font-size: 1rem;
+}
+.last-updated {
+  margin: 0.6rem 0 0;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+main {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem 2rem;
+  align-items: flex-start;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+  margin-bottom: 1rem;
+}
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.filter-group-select {
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 12rem;
+}
+.filter-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+  margin-right: 0.3rem;
+  width: 100%;
+}
+.filter-group-select select {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+  background: var(--bg);
+  color: var(--ink);
+  cursor: pointer;
+}
+.chip {
+  border: 1px solid var(--border);
+  background: var(--chip-bg);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.1s;
+}
+.chip:hover { transform: translateY(-1px); }
+.chip.active {
+  background: var(--chip-active-bg);
+  color: var(--chip-active-ink);
+  border-color: var(--chip-active-bg);
+}
+
+.results-count {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  margin: 1rem 0 0.75rem;
+}
+
+.event-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1rem;
+}
+
+.event-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.event-title {
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 0;
+}
+.event-title a {
+  color: inherit;
+  text-decoration: none;
+}
+.event-title a:hover { text-decoration: underline; }
+.event-when {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--primary-dark);
+  font-weight: 600;
+}
+.event-when.event { color: var(--primary-darker); }
+.time-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.time-toggle:hover { background: var(--primary-soft-2); }
+.time-toggle[aria-expanded="true"] {
+  background: var(--chip-active-bg);
+  color: var(--chip-active-ink);
+  border-color: var(--chip-active-bg);
+}
+.event-times {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+.event-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+  margin-top: 0.25rem;
+}
+.tag {
+  font-size: 0.72rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.tag-category { background: var(--accent-green); color: var(--ink); }
+.tag-discipline { background: var(--primary-soft); color: var(--ink); }
+
+.event-card-no-schedule { border-style: dashed; }
+.event-no-schedule-note {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.no-results {
+  color: var(--ink-soft);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.site-footer {
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  padding: 1.5rem 1.5rem 3rem;
+  max-width: 40rem;
+  margin: 0 auto;
+}

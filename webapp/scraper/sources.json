@@ -1,0 +1,105 @@
+{
+  "_comment": "Editable list of sources to scrape. Add new venues here — no code changes needed for sites that follow a typical text/HTML schedule layout. 'parser' selects a site-specific handler in parsers.py; use 'generic' if the venue has no custom parser yet.",
+  "sources": [
+    {
+      "id": "yoga-lecce-portal",
+      "name": "Yoga Lecce (portale lezioni)",
+      "url": "https://www.yogalecce.com/lezioni-yoga-lecce-provincia/",
+      "category": "association",
+      "discipline": "yoga",
+      "city": "Lecce e provincia",
+      "parser": "generic",
+      "enabled": true
+    },
+    {
+      "id": "embody-pilates",
+      "name": "Embody Pilates",
+      "url": "http://www.embodypilates.it/",
+      "category": "studio",
+      "discipline": "pilates",
+      "city": "Lecce",
+      "parser": "generic",
+      "enabled": true
+    },
+    {
+      "id": "pilates-lecce-paola-marzo",
+      "name": "Paola Marzo - Pilates a Lecce",
+      "url": "https://www.pilateslecce.it/",
+      "category": "studio",
+      "discipline": "pilates",
+      "city": "Lecce",
+      "parser": "generic",
+      "enabled": true
+    },
+    {
+      "id": "alma-sport",
+      "name": "Alma Sport",
+      "url": "https://www.almasportlecce.it/orari/",
+      "category": "gym",
+      "discipline": "yoga",
+      "city": "Lecce",
+      "parser": "generic",
+      "enabled": true
+    },
+    {
+      "id": "haumea-studio",
+      "name": "Haumea Studio",
+      "url": "https://haumeastudio.com/yoga-lecce/",
+      "category": "studio",
+      "discipline": "yoga",
+      "city": "Lecce",
+      "parser": "generic",
+      "enabled": true
+    },
+    {
+      "id": "il-sole-asd",
+      "name": "Scuola Arti Orientali \"IL SOLE\" A.S.D. (Iyengar Yoga)",
+      "url": "https://www.iyengaryoga.it/scuola/info/223",
+      "category": "association",
+      "discipline": "yoga",
+      "city": "Lecce",
+      "parser": "generic",
+      "enabled": true
+    },
+    {
+      "id": "masseria-chicco-rizzo",
+      "name": "Masseria Chicco Rizzo",
+      "url": "https://www.masseriachiccorizzo.it/sesione-yoga-e-pilates/",
+      "category": "masseria",
+      "discipline": "both",
+      "city": "Sternatia (LE)",
+      "parser": "generic",
+      "enabled": true
+    },
+    {
+      "id": "masseria-fontanelle",
+      "name": "Masseria Fontanelle",
+      "url": "https://www.masseriafontanelle.it/en/slow-living/sport-and-wellbeing/",
+      "category": "masseria",
+      "discipline": "both",
+      "city": "Lecce area",
+      "parser": "generic",
+      "enabled": true
+    },
+    {
+      "id": "masseria-scaledda",
+      "name": "Masseria Scaledda",
+      "url": "https://www.masseriascaledda.it/esperienze/yoga-retreat-masseria-salento-puglia.html",
+      "category": "masseria",
+      "discipline": "yoga",
+      "city": "Salento",
+      "parser": "generic",
+      "enabled": true
+    },
+    {
+      "id": "kundalini-yoga-mediterraneo",
+      "name": "Kundalini Yoga Festival Mediterraneo (Riva di Ugento Beach Resort)",
+      "url": "https://kundaliniyogamediterraneo.com/en",
+      "category": "beach_club",
+      "discipline": "yoga",
+      "city": "Marina di Ugento (LE)",
+      "parser": "generic",
+      "enabled": true
+    }
+  ]
+}

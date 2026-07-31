@@ -1,0 +1,349 @@
+{
+  "generated_at": "2026-07-31T13:15:47.689881+00:00",
+  "sources": [
+    {
+      "source_id": "yoga-lecce-portal",
+      "source_name": "Yoga Lecce (portale lezioni)",
+      "source_url": "https://www.yogalecce.com/lezioni-yoga-lecce-provincia/",
+      "category": "association",
+      "discipline": "yoga",
+      "city": "Lecce e provincia",
+      "scraped_at": "2026-07-31T13:15:43.119090+00:00",
+      "status": "ok",
+      "error": null,
+      "entries": [
+        {
+          "title": "Nada Yoga a Nardò con Simone",
+          "style": "Nada Yoga",
+          "raw_text": "𝐀𝐩𝐩𝐮𝐧𝐭𝐚𝐦𝐞𝐧𝐭𝐢: mercoledì 19:30 – venerdì 19:00",
+          "type": "recurring",
+          "days": [
+            "Mercoledì",
+            "Venerdì"
+          ],
+          "times": [
+            "19:30",
+            "19:00"
+          ]
+        },
+        {
+          "title": "Hatha Yoga a Galatina con Isaura",
+          "style": "Hatha",
+          "raw_text": "𝐀𝐩𝐩𝐮𝐧𝐭𝐚𝐦𝐞𝐧𝐭𝐢: martedì e giovedì, ore 14:10, Galatina – giovedì ore 15:45, Aradeo",
+          "type": "recurring",
+          "days": [
+            "Martedì",
+            "Giovedì"
+          ],
+          "times": [
+            "14:10",
+            "15:45"
+          ]
+        },
+        {
+          "title": "Hatha Yoga con Benni",
+          "style": "Hatha",
+          "raw_text": "𝐀𝐩𝐩𝐮𝐧𝐭𝐚𝐦𝐞𝐧𝐭𝐢: Lunedì 20:00 – Martedì 19:30 – Venerdì 10:00 e 19:00",
+          "type": "recurring",
+          "days": [
+            "Lunedì",
+            "Martedì",
+            "Venerdì"
+          ],
+          "times": [
+            "20:00",
+            "19:30",
+            "10:00",
+            "19:00"
+          ]
+        },
+        {
+          "title": "Odaka Yoga con Laura a Nardò",
+          "style": "Odaka Yoga",
+          "raw_text": "𝐀𝐩𝐩𝐮𝐧𝐭𝐚𝐦𝐞𝐧𝐭𝐢: martedì e venerdì 9:15 – 10:30",
+          "type": "recurring",
+          "days": [
+            "Martedì",
+            "Venerdì"
+          ],
+          "times": [
+            "09:15",
+            "10:30"
+          ]
+        },
+        {
+          "title": "Lezioni individuali e di gruppo Hatha e Vinyasa con Fabiana",
+          "style": "Hatha",
+          "raw_text": "𝐀𝐩𝐩𝐮𝐧𝐭𝐚𝐦𝐞𝐧𝐭𝐢: dal lunedì al venerdì su prenotazione, orari 10:30, 14:30, 18:00",
+          "type": "recurring",
+          "days": [
+            "Lunedì",
+            "Venerdì"
+          ],
+          "times": [
+            "10:30",
+            "14:30",
+            "18:00"
+          ]
+        },
+        {
+          "title": "Hatha Yoga Online con Francesca",
+          "style": "Hatha",
+          "raw_text": "𝐀𝐩𝐩𝐮𝐧𝐭𝐚𝐦𝐞𝐧𝐭𝐢: giovedì, dalle 19:00 alle 20:00",
+          "type": "recurring",
+          "days": [
+            "Giovedì"
+          ],
+          "times": [
+            "19:00",
+            "20:00"
+          ]
+        },
+        {
+          "title": "Vinyasa Yoga con Lidia a Brindisi",
+          "style": "Vinyasa",
+          "raw_text": "𝐀𝐩𝐩𝐮𝐧𝐭𝐚𝐦𝐞𝐧𝐭𝐢: Martedì e giovedì, 9:00 – 10:00, 17:00 – 18:00, 18:00 – 19:00",
+          "type": "recurring",
+          "days": [
+            "Martedì",
+            "Giovedì"
+          ],
+          "times": [
+            "09:00",
+            "10:00",
+            "17:00",
+            "18:00",
+            "18:00",
+            "19:00"
+          ]
+        },
+        {
+          "title": "Vira Flow Yoga al Coni",
+          "style": "Yoga",
+          "raw_text": "𝐀𝐩𝐩𝐮𝐧𝐭𝐚𝐦𝐞𝐧𝐭𝐢: Lunedì e Mercoledì 19:00 – 20:15",
+          "type": "recurring",
+          "days": [
+            "Lunedì",
+            "Mercoledì"
+          ],
+          "times": [
+            "19:00",
+            "20:15"
+          ]
+        },
+        {
+          "title": "Vinyasa Yoga con Benni",
+          "style": "Vinyasa",
+          "raw_text": "𝐀𝐩𝐩𝐮𝐧𝐭𝐚𝐦𝐞𝐧𝐭𝐢: Lunedì 18:45 –",
+          "type": "recurring",
+          "days": [
+            "Lunedì"
+          ],
+          "times": [
+            "18:45"
+          ]
+        },
+        {
+          "title": "Vinyasa Yoga con Benni",
+          "style": "Vinyasa",
+          "raw_text": "Mercoledì 19:45 –",
+          "type": "recurring",
+          "days": [
+            "Mercoledì"
+          ],
+          "times": [
+            "19:45"
+          ]
+        },
+        {
+          "title": "Vinyasa Yoga con Benni",
+          "style": "Vinyasa",
+          "raw_text": "Giovedì 19:00",
+          "type": "recurring",
+          "days": [
+            "Giovedì"
+          ],
+          "times": [
+            "19:00"
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "embody-pilates",
+      "source_name": "Embody Pilates",
+      "source_url": "http://www.embodypilates.it/",
+      "category": "studio",
+      "discipline": "pilates",
+      "city": "Lecce",
+      "scraped_at": "2026-07-31T13:15:44.155711+00:00",
+      "status": "ok",
+      "error": null,
+      "entries": [
+        {
+          "title": "Orari",
+          "style": null,
+          "raw_text": "dal lunedì al sabato: 10:00 - 19:00",
+          "type": "recurring",
+          "days": [
+            "Lunedì",
+            "Sabato"
+          ],
+          "times": [
+            "10:00",
+            "19:00"
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "pilates-lecce-paola-marzo",
+      "source_name": "Paola Marzo - Pilates a Lecce",
+      "source_url": "https://www.pilateslecce.it/",
+      "category": "studio",
+      "discipline": "pilates",
+      "city": "Lecce",
+      "scraped_at": "2026-07-31T13:15:44.488793+00:00",
+      "status": "no_matches",
+      "error": null,
+      "entries": []
+    },
+    {
+      "source_id": "alma-sport",
+      "source_name": "Alma Sport",
+      "source_url": "https://www.almasportlecce.it/orari/",
+      "category": "gym",
+      "discipline": "yoga",
+      "city": "Lecce",
+      "scraped_at": "2026-07-31T13:15:44.589435+00:00",
+      "status": "no_matches",
+      "error": null,
+      "entries": []
+    },
+    {
+      "source_id": "haumea-studio",
+      "source_name": "Haumea Studio",
+      "source_url": "https://haumeastudio.com/yoga-lecce/",
+      "category": "studio",
+      "discipline": "yoga",
+      "city": "Lecce",
+      "scraped_at": "2026-07-31T13:15:44.727978+00:00",
+      "status": "ok",
+      "error": null,
+      "entries": [
+        {
+          "title": "YOGA LIVELLO BASE",
+          "style": "Yoga",
+          "raw_text": "GIORNI: MARTEDì E VENERDì ORE: 18.30-19.30",
+          "type": "recurring",
+          "days": [
+            "Martedì",
+            "Venerdì"
+          ],
+          "times": [
+            "18:30",
+            "19:30"
+          ]
+        },
+        {
+          "title": "YOGA LIVELLO AVANZATO",
+          "style": "Yoga",
+          "raw_text": "GIORNI: MARTEDI E GIOVEDI ORE 19.30",
+          "type": "recurring",
+          "days": [
+            "Martedì",
+            "Giovedì"
+          ],
+          "times": [
+            "19:30"
+          ]
+        },
+        {
+          "title": "Prenota ora",
+          "style": null,
+          "raw_text": "GIORNI: SABATO MATTINA ORE 9.00",
+          "type": "recurring",
+          "days": [
+            "Sabato"
+          ],
+          "times": [
+            "09:00"
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "il-sole-asd",
+      "source_name": "Scuola Arti Orientali \"IL SOLE\" A.S.D. (Iyengar Yoga)",
+      "source_url": "https://www.iyengaryoga.it/scuola/info/223",
+      "category": "association",
+      "discipline": "yoga",
+      "city": "Lecce",
+      "scraped_at": "2026-07-31T13:15:44.917583+00:00",
+      "status": "no_matches",
+      "error": null,
+      "entries": []
+    },
+    {
+      "source_id": "masseria-chicco-rizzo",
+      "source_name": "Masseria Chicco Rizzo",
+      "source_url": "https://www.masseriachiccorizzo.it/sesione-yoga-e-pilates/",
+      "category": "masseria",
+      "discipline": "both",
+      "city": "Sternatia (LE)",
+      "scraped_at": "2026-07-31T13:15:45.473562+00:00",
+      "status": "ok",
+      "error": null,
+      "entries": [
+        {
+          "title": "Ogni sabato ore 18.00",
+          "style": null,
+          "raw_text": "Quando: Ogni sabato ore 18.00",
+          "type": "recurring",
+          "days": [
+            "Sabato"
+          ],
+          "times": [
+            "18:00"
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "masseria-fontanelle",
+      "source_name": "Masseria Fontanelle",
+      "source_url": "https://www.masseriafontanelle.it/en/slow-living/sport-and-wellbeing/",
+      "category": "masseria",
+      "discipline": "both",
+      "city": "Lecce area",
+      "scraped_at": "2026-07-31T13:15:46.121128+00:00",
+      "status": "no_matches",
+      "error": null,
+      "entries": []
+    },
+    {
+      "source_id": "masseria-scaledda",
+      "source_name": "Masseria Scaledda",
+      "source_url": "https://www.masseriascaledda.it/esperienze/yoga-retreat-masseria-salento-puglia.html",
+      "category": "masseria",
+      "discipline": "yoga",
+      "city": "Salento",
+      "scraped_at": "2026-07-31T13:15:47.157007+00:00",
+      "status": "no_matches",
+      "error": null,
+      "entries": []
+    },
+    {
+      "source_id": "kundalini-yoga-mediterraneo",
+      "source_name": "Kundalini Yoga Festival Mediterraneo (Riva di Ugento Beach Resort)",
+      "source_url": "https://kundaliniyogamediterraneo.com/en",
+      "category": "beach_club",
+      "discipline": "yoga",
+      "city": "Marina di Ugento (LE)",
+      "scraped_at": "2026-07-31T13:15:47.435944+00:00",
+      "status": "no_matches",
+      "error": null,
+      "entries": []
+    }
+  ]
+}

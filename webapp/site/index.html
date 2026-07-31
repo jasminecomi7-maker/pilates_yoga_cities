@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pilates &amp; Yoga a Lecce</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <h1>Pilates &amp; Yoga <span>a Lecce</span></h1>
+  <p class="subtitle">Corsi e appuntamenti raccolti da palestre, studio, associazioni e location speciali del Salento.</p>
+  <p class="last-updated" id="lastUpdated"></p>
+</header>
+
+<main>
+  <section class="filters" aria-label="Filtri">
+    <div class="filter-group filter-group-select">
+      <label class="filter-label" for="disciplineSelect">Disciplina</label>
+      <select id="disciplineSelect"></select>
+    </div>
+    <div class="filter-group filter-group-select">
+      <label class="filter-label" for="categorySelect">Tipo di luogo</label>
+      <select id="categorySelect"></select>
+    </div>
+    <div class="filter-group" id="dayFilters">
+      <span class="filter-label">Giorno</span>
+    </div>
+  </section>
+
+  <p class="results-count" id="resultsCount"></p>
+
+  <section id="eventList" class="event-list"></section>
+</main>
+
+<footer class="site-footer">
+  <p>Dati raccolti automaticamente dai siti dei singoli centri — orari e informazioni possono cambiare, verifica sempre sul sito o contatto ufficiale prima di partecipare.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
