@@ -157,8 +157,8 @@ main {
 }
 
 .event-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  display: flex;
+  flex-direction: column;
   gap: 1rem;
 }
 
@@ -169,8 +169,24 @@ main {
   box-shadow: var(--shadow);
   padding: 1.25rem;
   display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.event-card-content {
+  display: flex;
   flex-direction: column;
   gap: 0.5rem;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.event-card-image {
+  flex: 0 0 auto;
+  align-self: center;
+  width: clamp(56px, 14vw, 140px);
+  height: clamp(56px, 14vw, 140px);
+  object-fit: contain;
 }
 .event-title {
   font-size: 1.05rem;

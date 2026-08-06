@@ -186,6 +186,9 @@ function renderEventCard(source, entry) {
   const card = document.createElement("article");
   card.className = "event-card";
 
+  const content = document.createElement("div");
+  content.className = "event-card-content";
+
   const title = document.createElement("h3");
   title.className = "event-title";
   const titleLink = document.createElement("a");
@@ -194,7 +197,7 @@ function renderEventCard(source, entry) {
   titleLink.rel = "noopener noreferrer";
   titleLink.textContent = entry.title;
   title.appendChild(titleLink);
-  card.appendChild(title);
+  content.appendChild(title);
 
   const when = document.createElement("div");
   when.className = "event-when" + (entry.type === "event" ? " event" : "");
@@ -227,13 +230,16 @@ function renderEventCard(source, entry) {
     when.appendChild(toggle);
     when.appendChild(timesEl);
   }
-  card.appendChild(when);
+  content.appendChild(when);
 
   const meta = document.createElement("div");
   meta.className = "event-meta";
   meta.appendChild(makeTag(DISCIPLINE_LABELS[source.discipline] || source.discipline, "tag-discipline"));
   meta.appendChild(makeTag(CATEGORY_LABELS[source.category] || source.category, "tag-category"));
-  card.appendChild(meta);
+  content.appendChild(meta);
+
+  card.appendChild(content);
+  card.appendChild(makeCardImage());
 
   return card;
 }
@@ -245,9 +251,21 @@ function makeTag(text, cls) {
   return span;
 }
 
+function makeCardImage() {
+  const img = document.createElement("img");
+  img.className = "event-card-image";
+  img.src = "assets/card-illustration.svg";
+  img.alt = "";
+  img.loading = "lazy";
+  return img;
+}
+
 function renderNoScheduleCard(source) {
   const card = document.createElement("article");
   card.className = "event-card event-card-no-schedule";
+
+  const content = document.createElement("div");
+  content.className = "event-card-content";
 
   const title = document.createElement("h3");
   title.className = "event-title";
@@ -257,18 +275,21 @@ function renderNoScheduleCard(source) {
   titleLink.rel = "noopener noreferrer";
   titleLink.textContent = source.source_name;
   title.appendChild(titleLink);
-  card.appendChild(title);
+  content.appendChild(title);
 
   const note = document.createElement("div");
   note.className = "event-no-schedule-note";
   note.textContent = `Orari non disponibili · ${source.city} · visita il sito`;
-  card.appendChild(note);
+  content.appendChild(note);
 
   const meta = document.createElement("div");
   meta.className = "event-meta";
   meta.appendChild(makeTag(DISCIPLINE_LABELS[source.discipline] || source.discipline, "tag-discipline"));
   meta.appendChild(makeTag(CATEGORY_LABELS[source.category] || source.category, "tag-category"));
-  card.appendChild(meta);
+  content.appendChild(meta);
+
+  card.appendChild(content);
+  card.appendChild(makeCardImage());
 
   return card;
 }
